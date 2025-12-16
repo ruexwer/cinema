@@ -22,9 +22,6 @@ body {
     transition: 0.2s;
 }
 
-.control-btn:hover {
-    background: #2563eb;
-}
 
 #film-display {
     width: 520px;
@@ -61,8 +58,4 @@ body {
     border: 1px solid #cbd5f5;
     outline: none;
     font-size: 14px;
-}
-
-#film-display input:focus {
-    border-color: #3b82f6
 }
